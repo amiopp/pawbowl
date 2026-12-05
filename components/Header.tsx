@@ -17,7 +17,7 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-sand/60 bg-paper/90 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-sand/60 bg-white">
       <div className="mx-auto flex min-h-18 max-w-7xl items-center justify-between gap-4 px-5 md:min-h-21 md:px-8">
         <a
           href="#accueil"
@@ -25,12 +25,14 @@ export function Header() {
           className="relative z-10 shrink-0 rounded-sm focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-orange"
         >
           <Image
-            src="/images/pawbowl-logo-white.png"
+            src="/images/pawbowl-logo-transparent.png"
             alt="PawBowl"
-            width={2170}
-            height={725}
+            width={2173}
+            height={724}
+            sizes="(max-width: 639px) 132px, 154px"
+            quality={90}
             priority
-            className="aspect-[1172/308] h-auto w-[132px] bg-white object-cover sm:w-[154px]"
+            className="h-auto w-[132px] sm:w-[154px]"
           />
         </a>
 
