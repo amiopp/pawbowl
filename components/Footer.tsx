@@ -15,11 +15,13 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-9 px-5 py-12 md:grid-cols-[1.3fr_0.7fr_0.8fr] md:px-8 md:py-14">
         <div>
           <Image
-            src="/images/pawbowl-logo-white.png"
+            src="/images/pawbowl-logo-transparent.png"
             alt="PawBowl"
-            width={2170}
-            height={725}
-            className="aspect-[1172/308] h-auto w-[150px] bg-white object-cover"
+            width={2173}
+            height={724}
+            sizes="150px"
+            quality={90}
+            className="h-auto w-[150px]"
           />
           <p className="mt-4 max-w-sm text-sm leading-6 text-ink-muted">
             De vrais repas frais pour chiens et chats, préparés avec amour à
