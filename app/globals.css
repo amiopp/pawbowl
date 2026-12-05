@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@source not "../.agents";
+@source not "../.codex";
 
 @theme {
   --color-cream: #fff8ed;

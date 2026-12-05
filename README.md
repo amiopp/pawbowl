@@ -53,7 +53,7 @@ public/images/      Logo et visuels PawBowl
 {
   name: "Poulet",
   orderName: "Poulet 500g",
-  price: 25,
+  price: 30,
   available: true,
   image: "/images/recipe-chicken-500g.png"
 }

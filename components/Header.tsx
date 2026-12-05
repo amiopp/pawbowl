@@ -25,12 +25,12 @@ export function Header() {
           className="relative z-10 shrink-0 rounded-sm focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-orange"
         >
           <Image
-            src="/images/pawbowl-logo.png"
+            src="/images/pawbowl-logo-white.png"
             alt="PawBowl"
-            width={1172}
-            height={308}
+            width={2170}
+            height={725}
             priority
-            className="h-auto w-[132px] sm:w-[154px]"
+            className="aspect-[1172/308] h-auto w-[132px] bg-white object-cover sm:w-[154px]"
           />
         </a>
 

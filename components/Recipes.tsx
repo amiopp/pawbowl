@@ -26,7 +26,7 @@ export function Recipes() {
         </div>
 
         <p className="mx-auto mt-7 max-w-2xl text-center text-xs leading-5 text-ink-muted">
-          Le poulet est disponible à 25 DH les 500 g pour chiens et chats.
+          Le poulet est disponible à 30 DH les 500 g pour chiens et chats.
         </p>
       </div>
     </section>
